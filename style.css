@@ -1,0 +1,444 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f2ee;
+    color: #263640;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 1100px;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: #17232b;
+    color: white;
+    padding: 20px 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #d66b3d;
+}
+
+.nav a {
+    margin-left: 25px;
+    color: #c6cdd0;
+    font-size: 15px;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: white;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: white;
+}
+
+.hero {
+    background-color: #17232b;
+    background-image: linear-gradient(rgba(15, 22, 27, 0.75), rgba(15, 22, 27, 0.75)), url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 0;
+}
+
+.small-title {
+    color: #d66b3d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    line-height: 1.1;
+}
+
+.hero h1 span,
+.page-top h1 span {
+    color: #d66b3d;
+}
+
+.hero-text {
+    width: 450px;
+    margin-top: 18px;
+    margin-bottom: 25px;
+    color: #dddddd;
+    line-height: 1.5;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d66b3d;
+    color: white;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #b85328;
+}
+
+.btn-dark {
+    background-color: #17232b;
+}
+
+.btn-dark:hover {
+    background-color: #d66b3d;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.section-desc {
+    color: #666666;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    width: 33.33%;
+    border: 1px solid #dddddd;
+}
+
+.num {
+    color: #d66b3d;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.dark-block {
+    background-color: #17232b;
+    color: white;
+    padding: 60px 0;
+}
+
+.dark-block .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dark-block h2 {
+    font-size: 32px;
+}
+
+.link {
+    color: #d66b3d;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.page-top {
+    background-color: #e6e5df;
+    padding: 60px 0;
+}
+
+.page-top h1 {
+    font-size: 44px;
+    margin-bottom: 10px;
+}
+
+.page-top p:last-child {
+    color: #666666;
+}
+
+.collection {
+    padding: 50px 0 80px;
+}
+
+.filter-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.filter-row > p {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-btn {
+    padding: 8px 14px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #17232b;
+    color: white;
+    border-color: #17232b;
+}
+
+.car-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.car-card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    width: 350px;
+}
+
+.car-card.hide {
+    display: none;
+}
+
+.car-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+    background-color: #cccccc;
+}
+
+.car-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.car-year {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    background-color: #d66b3d;
+    color: white;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.car-info {
+    padding: 18px;
+}
+
+.car-type {
+    color: #d66b3d;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.car-info h2 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.car-info > p:last-child {
+    color: #666666;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.about-layout {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.about-photo {
+    position: relative;
+    width: 50%;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.photo-label {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background-color: #d66b3d;
+    color: white;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.about-copy {
+    width: 50%;
+}
+
+.about-copy h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.about-copy > p:not(.small-title) {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 12px;
+}
+
+.about-copy .btn {
+    margin-top: 20px;
+}
+
+.stats {
+    background-color: #e6e5df;
+    padding: 40px 0;
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.stats-grid strong {
+    display: block;
+    color: #d66b3d;
+    font-size: 32px;
+}
+
+.stats-grid span {
+    color: #666666;
+    font-size: 14px;
+}
+
+.footer {
+    background-color: #17232b;
+    color: #c6cdd0;
+    padding: 20px 0;
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+    .container {
+        width: 95%;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .about-layout {
+        flex-direction: column;
+    }
+
+    .about-photo,
+    .about-copy {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .nav.open {
+        display: block;
+        background-color: #17232b;
+        padding: 15px;
+    }
+
+    .nav.open a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .dark-block .container,
+    .filter-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .car-card {
+        width: 100%;
+    }
+
+    .stats-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetroDrive - Автомобілі</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="container">
+        <a href="index.html" class="logo">RETRO<span>DRIVE</span></a>
+        <button class="menu-btn" type="button">☰</button>
+        <div class="nav">
+            <a href="index.html">Головна</a>
+            <a href="cars.html" class="active">Автомобілі</a>
+            <a href="about.html">Про проєкт</a>
+        </div>
+    </div>
+</div>
+
+<div class="page-top">
+    <div class="container">
+        <p class="small-title">КАТАЛОГ · 2026</p>
+        <h1>Автомобільні <span>легенди</span></h1>
+        <p>Кілька відомих машин різних років — можна пофільтрувати за типом.</p>
+    </div>
+</div>
+
+<div class="collection">
+    <div class="container">
+        <div class="filter-row">
+            <p>КАТЕГОРІЯ:</p>
+            <div class="filters">
+                <button type="button" class="filter-btn active" data-filter="all">Усі</button>
+                <button type="button" class="filter-btn" data-filter="classic">Класика</button>
+                <button type="button" class="filter-btn" data-filter="sport">Спорт</button>
+                <button type="button" class="filter-btn" data-filter="luxury">Люкс</button>
+            </div>
+        </div>
+
+        <div class="car-grid">
+            <div class="car-card" data-category="classic">
+                <div class="car-image">
+                    <img src="https://prod.pictures.autoscout24.net/listing-images/b961ac23-8a51-428f-894d-9ac435fc13c1_ecd9db27-8c9e-4337-8ad7-8d20c2e70bd9.jpg/250x188.webp" alt="Porsche 911">
+                    <span class="car-year">1960–1980</span>
+                </div>
+                <div class="car-info">
+                    <p class="car-type">КЛАСИКА</p>
+                    <h2>Porsche 911</h2>
+                    <p>Впізнавана форма кузова та двигун ззаду — одна з найвідоміших моделей у світі.</p>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="luxury">
+                <div class="car-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_8o3LsVdiUZqIv4XC_M8J1wTnuzYsTqCvnQWjNpUg97tRhzvSBvDtfa8G&s=10">
+                    <span class="car-year">1970–1990</span>
+                </div>
+                <div class="car-info">
+                    <p class="car-type">ЛЮКС</p>
+                    <h2>Mercedes-Benz</h2>
+                    <p>Комфортний салон, плавний хід і міцна конструкція, яку хвалять досі.</p>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="sport">
+                <div class="car-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQBzYm8nhlYMRhFcGAgrgKIzU-2YRKF3QVooFbetI9h1fWFoyIza8LiujB&s=10" alt="Ford Mustang">
+                    <span class="car-year">1960–1970</span>
+                </div>
+                <div class="car-info">
+                    <p class="car-type">СПОРТ</p>
+                    <h2>Ford Mustang</h2>
+                    <p>Класичний американський маслкар із довгим капотом і яскравим виглядом.</p>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="classic">
+                <div class="car-image">
+                    <img src="https://cdn3.riastatic.com/photosnew/auto/photo/bmw_3-series__647660089fx.jpg" alt="BMW 3 Series">
+                    <span class="car-year">1980–1990</span>
+                </div>
+                <div class="car-info">
+                    <p class="car-type">КЛАСИКА</p>
+                    <h2>BMW 3 Series</h2>
+                    <p>Компактна модель із заднім приводом, яка сподобалася багатьом водіям.</p>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="sport">
+                <div class="car-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd6ZZplltPzvQT64vlalUZBAXfPcQlq8WMuj8NZ4MXmBBEPzGYawcOpvI5&s=10" alt="Японські спорткари">
+                    <span class="car-year">1990-ті</span>
+                </div>
+                <div class="car-info">
+                    <p class="car-type">СПОРТ</p>
+                    <h2>Японська школа</h2>
+                    <p>Легкі купе з турбомоторами з 90-х, які стали популярними серед фанатів тюнінгу.</p>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="luxury">
+                <div class="car-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvzjdn92T-jRbPovrDJub4xch1PrKLkeleHZ5IUktlKg&s=10" alt="Європейські седани">
+                    <span class="car-year">1980–2000</span>
+                </div>
+                <div class="car-info">
+                    <p class="car-type">ЛЮКС</p>
+                    <h2>Європейський клас</h2>
+                    <p>Зручні седани для поїздок на великі відстані з нормальним комфортом і динамікою.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    <div class="container">
+        <p>RETRODRIVE  2026</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
